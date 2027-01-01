@@ -1,217 +1,132 @@
 <div align="center">
 
-<img src="./assets/banner.svg" alt="Satyam Diwaker — Full-Stack Developer" width="100%"/>
-
-<br/>
+<img src="./assets/banner.svg" alt="Satyam Diwaker | Full-Stack Developer" width="100%" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3200&pause=900&color=B794F6&center=true&vCenter=true&width=650&lines=Full-Stack+Developer+%7C+React+%2B+Node.js+%2B+FastAPI;Building+AI-Integrated+Web+Apps;Cloud+Computing+%7C+Cybersecurity+%7C+Docker;Computer+Science+Student+%40+RBMI+(AKTU)" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3200&pause=900&color=B794F6&center=true&vCenter=true&width=720&lines=Full-Stack+Developer+%7C+React+%2B+Node.js;Building+useful+web+apps+with+security+in+mind;B.Tech+CSE+%40+RBMI+(AKTU)" alt="Full-stack developer, security-focused builder, and computer science student" />
 </a>
 
-<br/>
+<br />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-satyamdiwaker-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/satyamdiwaker-71139b2b3)
-[![Email](https://img.shields.io/badge/Email-satyamdiwaker863%40gmail.com-FF5C7A?style=flat-square&logo=gmail&logoColor=white)](mailto:satyamdiwaker863@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/satyamdiwaker-71139b2b3)
+[![Email](https://img.shields.io/badge/Email-Contact-FF5C7A?style=flat-square&logo=gmail&logoColor=white)](mailto:satyamdiwaker863@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github)](https://github.com/Satyamdiwaker000001)
 [![Profile Views](https://komarev.com/ghpvc/?username=satyamdiwaker000001&style=flat-square&color=8b5cf6&label=Profile+Views)](https://github.com/satyamdiwaker000001)
 
 </div>
 
-<br/>
-
-## Introduction
-
-I'm a Computer Science undergraduate building responsive, full-stack web applications —
-React on the front end, Node.js and FastAPI on the back end, SQL underneath. My current
-project scores links for malicious intent in real time, with an AI model being integrated
-to sharpen that scoring. I'm drawn to the parts of engineering that sit close to
-infrastructure and security: containers, cloud computing, and the habits that keep an
-application trustworthy in production, not just working on my machine. Final-year B.Tech
-CSE student at RBMI Group of Institutions (AKTU), building toward a role where I own a
-feature end to end.
-
-<br/>
-
-## Short Bio
-
-- 🎓 Final-year B.Tech CSE student (2023–2027) at RBMI Group of Institutions, AKTU
-- 🧩 Full-stack developer — React, Node.js, FastAPI, MySQL
-- ☁️ Exploring cloud computing, Docker, and application security
-- 🛡️ Currently building an AI-integrated phishing/link-scoring web app
-- 🤝 Comfortable in cross-functional teams, Git as the collaboration backbone
-
-<br/>
-
-## Current Focus
-
-```
-Currently Building     → Phishing Detection — real-time link scoring with AI model integration
-Currently Exploring    → Docker, PostgreSQL, NestJS
-Areas of Interest      → Cloud computing, application security
-Current Tech Stack     → React · Node.js · FastAPI · MySQL · Git
-```
-
-<br/>
+---
 
 ## About Me
 
-I work across the stack — React interfaces on top, Node.js and FastAPI services
-underneath, MySQL holding the data. My current project reflects where my interest is
-heading: a web app that fetches a link and scores it for malicious intent in real time,
-with an AI model being integrated to improve that score. I keep circling back to cloud
-computing and application security as the layer I want to go deeper on next, alongside
-tools like Docker and PostgreSQL.
+I'm a B.Tech Computer Science student and full-stack developer at **RBMI Group of Institutions (AKTU)**. I build responsive web applications with React and JavaScript/TypeScript, backed by Node.js or FastAPI and relational databases. I'm especially interested in application security, cloud computing, and taking a feature from its first design through implementation.
 
-Outside of assigned coursework, I've taken on coordination roles in technical and
-cultural events — the same instinct that makes we want to understand a system well
-enough to explain it, not just get it running.
+- **Currently focused on:** phishing and malicious-link detection, full-stack application development
+- **Exploring:** Docker, PostgreSQL, NestJS, cloud computing, application security
+- **Education:** B.Tech in Computer Science and Engineering, RBMI Group of Institutions (AKTU), 2023–2027
+- **Based in:** Bareilly, Uttar Pradesh, India
 
-<br/>
-
-## Tech Stack
-
-<details open>
-<summary><b>Programming Languages</b></summary><br/>
-
-![JavaScript](https://img.shields.io/badge/JavaScript-8B5CF6?style=for-the-badge&logo=javascript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-FF9950?style=for-the-badge&logo=python&logoColor=white)
-
-</details>
-
-<details open>
-<summary><b>Frontend & Backend</b></summary><br/>
-
-![HTML5](https://img.shields.io/badge/HTML5-FF5C7A?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-8B5CF6?style=for-the-badge&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-15161a?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-FF9950?style=for-the-badge&logo=node.js&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-8B5CF6?style=for-the-badge&logo=nestjs&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-05998b?style=for-the-badge&logo=fastapi&logoColor=white)
-
-</details>
-
-<details open>
-<summary><b>Database, Cloud & Tools</b></summary><br/>
-
-![MySQL](https://img.shields.io/badge/MySQL-8B5CF6?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-FF9950?style=for-the-badge&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-FF5C7A?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-8B5CF6?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-15161a?style=for-the-badge&logo=github&logoColor=white)
-![VSCode](https://img.shields.io/badge/VS%20Code-FF9950?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
-</details>
-
-<details open>
-<summary><b>Soft Skills</b></summary><br/>
-
-`Communication` · `Leadership` · `Teamwork` · `Problem Solving` · `Critical Thinking`
-
-</details>
-
-<br/>
-
-## Featured Project
+## Featured Projects
 
 <table>
-<tr>
-<td width="100%" valign="top">
-
-### 🛡️ Phishing Detection
-*In Progress — Feb 2026 onward*
-
-Real-time link-scoring web app with AI model integration in progress.
-- **Stack:** React · JavaScript · HTML · CSS · Python (FastAPI)
-- **Feature:** Fetches a submitted link and displays a live malicious-score result
-- **In Progress:** Integrating an AI model to improve scoring accuracy beyond the initial heuristic
-
-</td>
-</tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🛡️ <a href="https://github.com/Satyamdiwaker000001/PhishGaurd_Project">PhishGaurd</a></h3>
+      <p>A malicious-URL interception project focused on real-time link checks, machine-learning support, microservices, and unified threat analytics.</p>
+      <p><strong>Tech:</strong> React · TypeScript</p>
+      <p><a href="https://github.com/Satyamdiwaker000001/PhishGaurd_Project">View repository →</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🤝 <a href="https://github.com/Satyamdiwaker000001/Collaborators">Collaborators</a></h3>
+      <p>A team and assessment management platform concept connecting project governance, collaboration, interviews, and technical assessments. The repository currently describes the project as planning-stage.</p>
+      <p><strong>Tech:</strong> React · TypeScript · Node.js · Express · PostgreSQL</p>
+      <p><a href="https://collaborators-mu.vercel.app">Visit project site →</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔐 <a href="https://github.com/Satyamdiwaker000001/DocVault">DocVault</a></h3>
+      <p>A secure digital vault concept for managing personal documents, with AI-powered features.</p>
+      <p><a href="https://github.com/Satyamdiwaker000001/DocVault">View repository →</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧩 <a href="https://github.com/Satyamdiwaker000001/SDC_Portal">SDC Web Portal</a></h3>
+      <p>A student-led Software Development Cell portal supporting the campus tech community and showcasing its projects.</p>
+      <p><strong>Tech:</strong> JavaScript</p>
+      <p><a href="https://github.com/Satyamdiwaker000001/SDC_Portal">View repository →</a></p>
+    </td>
+  </tr>
 </table>
 
-<br/>
-
-## GitHub Analytics
+## GitHub Snapshot
 
 <div align="center">
 
-<img src="./assets/stats-card.svg" width="100%"/>
+<table>
+  <tr>
+    <td align="center"><strong>757</strong><br />Commit contributions</td>
+    <td align="center"><strong>181</strong><br />Pull requests created</td>
+    <td align="center"><strong>179</strong><br />Pull requests merged</td>
+    <td align="center"><strong>11</strong><br />Issues created</td>
+  </tr>
+  <tr>
+    <td align="center"><strong>7 days</strong><br />Current contribution streak</td>
+    <td align="center"><strong>10 days</strong><br />Longest contribution streak</td>
+    <td align="center"><strong>0.96</strong><br />Commits per day average</td>
+    <td align="center"><strong>0.23</strong><br />Pull requests per day average</td>
+  </tr>
+</table>
 
-<br/>
+<sub>Snapshot as of January 1, 2027. Daily averages use 786 days since joining GitHub (November 6, 2024). Commit and streak totals follow GitHub contribution activity; PR and issue totals are authored by me.</sub>
 
-<img src="https://streak-stats.demolab.com/?user=satyamdiwaker000001&theme=tokyonight&hide_border=true&background=0D0D0D&ring=8B5CF6&fire=FF5C7A&currStreakLabel=FF9950" />
+<br /><br />
 
-<br/>
+<img src="./assets/stats-card.svg" width="100%" alt="GitHub profile statistics" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=satyamdiwaker000001&theme=react-dark&hide_border=true&bg_color=0D0D0D&color=8B5CF6&line=FF9950&point=FF5C7A" width="100%"/>
+<br /><br />
 
-<br/><br/>
-
-<img src="https://github-trophies.vercel.app/?username=satyamdiwaker000001&theme=darkhub&no-frame=true&margin-w=8&row=1" />
-
-</div>
-
-<br/>
-
-<div align="center">
-
-### 3D Contribution Skyline
-
-<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution skyline"/>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-### Contribution Snake
-
-<img alt="contribution snake animation" src="https://raw.githubusercontent.com/satyamdiwaker000001/satyamdiwaker000001/output/snake.svg" width="100%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=satyamdiwaker000001&theme=react-dark&hide_border=true&bg_color=0D0D0D&color=8B5CF6&line=FF9950&point=FF5C7A" width="100%" alt="GitHub contribution activity graph" />
 
 </div>
 
-<br/>
+<details>
+  <summary><strong>Contribution snake</strong></summary>
+  <br />
+  <img src="https://raw.githubusercontent.com/satyamdiwaker000001/satyamdiwaker000001/output/snake.svg" width="100%" alt="Animated contribution snake" />
+</details>
 
-## Achievements
+## Technical Skills
 
-- Volunteered in technical and cultural events, coordinating smooth execution and participation
-
-<br/>
+| Area | Technologies |
+|---|---|
+| **Languages** | JavaScript, TypeScript, Python, C++ |
+| **Frontend** | React, HTML5, CSS3 |
+| **Backend** | Node.js, Express, FastAPI, NestJS |
+| **Data** | MySQL, PostgreSQL |
+| **Tools & Platforms** | Git, GitHub, Docker, VS Code |
+| **Strengths** | Communication, teamwork, leadership, problem solving |
 
 ## Certifications
 
-| Certification | Provider |
-|---|---|
-| Java Basic | LinkedIn Learning |
-| MySQL Essential Training | LinkedIn Learning |
-| MySQL Data Analysis | LinkedIn Learning |
-| HTML Essential Training | LinkedIn Learning |
-| Deloitte Australia — Technology Job Simulation | Forage / Deloitte |
+- Java Basic — LinkedIn Learning
+- MySQL Essential Training — LinkedIn Learning
+- MySQL Data Analysis — LinkedIn Learning
+- HTML Essential Training — LinkedIn Learning
+- Deloitte Australia Technology Job Simulation — Forage
 
-<br/>
+## Experience & Activities
 
-## A Thought
+- Volunteered at technical and cultural events, supporting coordination and smooth execution.
+- Collaborate on projects using Git and GitHub as the shared development workflow.
 
-> *"A feature isn't finished when it runs — it's finished when someone else*
-> *can read it, break it on purpose, and still trust what's left standing."*
+## Let's Connect
 
-<br/>
-
-## Contact
+I'm open to connecting about full-stack development, application security, cloud technologies, and collaborative projects.
 
 <div align="center">
-
-Open to conversations on full-stack development, cloud infrastructure, and
-application security.
 
 [![LinkedIn](https://img.shields.io/badge/Connect-LinkedIn-8B5CF6?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/satyamdiwaker-71139b2b3)
-[![Email](https://img.shields.io/badge/Reach%20Out-Email-FF5C7A?style=for-the-badge&logo=gmail&logoColor=white)](mailto:satyamdiwaker863@gmail.com)
-[![GitHub](https://img.shields.io/badge/Follow-GitHub-FF9950?style=for-the-badge&logo=github&logoColor=white)](https://github.com/satyamdiwaker000001)
+[![Email](https://img.shields.io/badge/Email-Me-FF5C7A?style=for-the-badge&logo=gmail&logoColor=white)](mailto:satyamdiwaker863@gmail.com)
+[![GitHub](https://img.shields.io/badge/Follow-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Satyamdiwaker000001)
 
-</div>
-
-<br/>
-
-<div align="center">
-<sub>Built with React, FastAPI, and a lot of tab-switching between docs.</sub>
 </div>
