@@ -109,12 +109,16 @@ Deloitte Australia Technology Job Simulation — **Forage**
 - Volunteered at technical and cultural events, supporting coordination and smooth execution.
 - Collaborate on projects using Git and GitHub as the shared development workflow.
 
+## 📈 Daily commit activity
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=satyamdiwaker000001&theme=react-dark&hide_border=true&bg_color=0D0D0D&color=8B5CF6&line=FF9950&point=FF5C7A" width="100%" alt="Daily GitHub commit activity" />
+</div>
+
 <details>
-  <summary><strong>Contribution activity</strong></summary>
+  <summary><strong>Contribution animation</strong></summary>
   <br />
   <div align="center">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=satyamdiwaker000001&theme=react-dark&hide_border=true&bg_color=0D0D0D&color=8B5CF6&line=FF9950&point=FF5C7A" width="100%" alt="GitHub contribution activity graph" />
-    <br /><br />
     <img src="https://raw.githubusercontent.com/satyamdiwaker000001/satyamdiwaker000001/output/snake.svg" width="100%" alt="Animated contribution snake" />
   </div>
 </details>
